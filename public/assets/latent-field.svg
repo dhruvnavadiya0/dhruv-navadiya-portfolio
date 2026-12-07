@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(470 0 0 310 1040 420)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c6f36a" stop-opacity=".19"/><stop offset="1" stop-color="#c6f36a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="180" x2="1290" y1="120" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c6f36a" stop-opacity=".06"/><stop offset=".54" stop-color="#c6f36a" stop-opacity=".52"/><stop offset="1" stop-color="#c6f36a" stop-opacity=".08"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0v42" stroke="#d5e5bd" stroke-opacity=".045"/>
+    </pattern>
+    <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <path fill="url(#glow)" d="M0 0h1440v900H0z"/><path fill="url(#grid)" d="M0 0h1440v900H0z"/>
+  <g stroke="url(#line)" stroke-width="1">
+    <path d="m130 633 131-216 183 106 145-260 186 180 129-126 197 177 180-220"/>
+    <path d="m130 633 250 94 64-204 145 56 186-130 129 201 197-80 180-40" stroke-opacity=".55"/>
+    <path d="m261 417 119 310 247-148 148 74 129-200 197 174 180-134" stroke-opacity=".42"/>
+    <path d="m444 523 196-260 135 180 129-126 326-43M380 727l180-264 98 116 277-62 138 96 277-80" stroke-opacity=".3"/>
+    <path d="m261 417 183 106 196 110 246-74 129 75 197-175M640 263l-76 200 174 106 145-74 126 49" stroke-opacity=".48"/>
+  </g>
+  <g fill="#c6f36a">
+    <circle cx="130" cy="633" r="3" opacity=".4"/><circle cx="261" cy="417" r="4" opacity=".7"/><circle cx="380" cy="727" r="2.5" opacity=".35"/>
+    <circle cx="444" cy="523" r="5" opacity=".8"/><circle cx="564" cy="463" r="3" opacity=".6"/><circle cx="640" cy="263" r="3.5" opacity=".65"/>
+    <circle cx="690" cy="629" r="4" opacity=".75"/><circle cx="738" cy="443" r="5" opacity=".85"/><circle cx="886" cy="517" r="3" opacity=".55"/>
+    <circle cx="915" cy="317" r="4" opacity=".75"/><circle cx="1044" cy="618" r="5" opacity=".85"/><circle cx="1085" cy="491" r="3" opacity=".55"/>
+    <circle cx="1241" cy="394" r="4" opacity=".7"/><circle cx="1330" cy="614" r="3" opacity=".45"/>
+  </g>
+  <g fill="#c6f36a" filter="url(#soft)" opacity=".52">
+    <circle cx="738" cy="443" r="7"/><circle cx="1044" cy="618" r="7"/><circle cx="444" cy="523" r="6"/>
+  </g>
+</svg>

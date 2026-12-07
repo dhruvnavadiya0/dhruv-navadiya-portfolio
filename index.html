@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dhruv Navadiya — AI Engineer &amp; Builder</title>
+  <meta
+    name="description"
+    content="Portfolio of Dhruv Navadiya, an AI & Data Science undergraduate building practical Machine Learning, Generative AI, RAG, and backend engineering systems."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <canvas class="ambient-field" id="ambient-field" aria-hidden="true"></canvas>
+
+  <!-- Fixed top navigation -->
+  <header class="site-header" id="site-header">
+    <a class="logo" href="#top" aria-label="Dhruv Navadiya Home">Dhruv Navadiya</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="/Dhruv-Navadiya-Resume.pdf" target="_blank" rel="noopener noreferrer">Resume ↗</a>
+      <a class="pill" href="#contact">Let’s talk</a>
+    </nav>
+  </header>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Interactive 3D neural field -->
+  <section class="hero-stage" id="top" aria-label="Introduction">
+    <div id="valley" aria-hidden="true">
+      <div class="js-canvas-container"></div>
+    </div>
+    <div class="hero-grid-lines" aria-hidden="true"></div>
+    <div class="hero-content" id="ui">
+      <div class="hero-kicker"><span class="live-dot"></span> AI &amp; DATA SCIENCE <span class="kicker-divider">/</span> MUMBAI, INDIA</div>
+      <h1>Intelligence,<br /><span>engineered.</span></h1>
+      <p class="hero-description">I build practical machine learning and generative AI systems — from retrieval and reasoning to the infrastructure that makes them useful.</p>
+      <div class="hero-actions">
+        <a class="hero-primary" href="#projects">Explore selected work <span>↘</span></a>
+        <a class="hero-secondary" href="mailto:navadiyadhruv65@gmail.com">Start a conversation <span>↗</span></a>
+      </div>
+    </div>
+    <div class="hero-visual-label" aria-hidden="true"><span>FIG 01</span><span>NEURAL FIELD / 001</span></div>
+    <div class="hero-bottomline">
+      <span>DHRUV NAVADIYA <i>—</i> MACHINE LEARNING · GENERATIVE AI</span>
+      <a href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </div>
+  </section>
+
+  <section class="proof-strip" aria-label="Quick profile facts">
+    <div><span>INSTITUTE</span><strong>K. J. Somaiya Institute of Technology</strong><small>B.Tech · AI &amp; Data Science</small></div>
+    <div><span>CLASS OF</span><strong>2027</strong></div>
+    <div><span>ACADEMIC RECORD</span><strong>8.43 / 10 <small>through Semester VI</small></strong></div>
+    <div><span>BASED IN</span><strong>Mumbai, India</strong></div>
+  </section>
+
+  <!-- Main Portfolio Content -->
+  <main id="main-content" class="portfolio-main"></main>
+
+  <!-- Project Detail Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-panel" tabindex="-1">
+      <div class="modal-header">
+        <div>
+          <p class="modal-category" id="modal-category"></p>
+          <h2 class="modal-title" id="modal-title"></h2>
+        </div>
+        <button
+          class="modal-close"
+          id="modal-close"
+          type="button"
+          aria-label="Close project details"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="cursor-follower" id="cursor-follower" aria-hidden="true"><span></span></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
